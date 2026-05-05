@@ -1,0 +1,7 @@
+
+This mixed-methods study investigated the relationship between dietary sugar intake and dental caries severity among 280 Aboriginal and Torres Strait Islander adults. The study demonstrates a significant clinical gradient where high-frequency consumption of sugary drinks and added sugars is directly associated with extensive, cavitated dental lesions.
+•	High disease burden: Two-thirds (67.5%) of participants had clinically detected dental caries, with 41% having advanced, extensive-stage lesions.
+•	Sugar-sweetened beverages: Sugary drinks exhibited the strongest correlation with caries burden. Participants with extensive caries were twice as likely to consume 4 or more servings of sugary drinks daily as those with moderate or initial caries.
+•	Structural Determinants: Qualitative data reveal that dietary choices are not merely individual preferences but are constrained by food insecurity, the high cost of fresh produce in rural areas, and the historical disruption of traditional food systems.
+•	Clinical Engagement: The nature of dietary advice in dental settings is a pivotal factor in patient retention; judgmental or shaming communication leads to disengagement, whereas culturally safe, non-judgmental advice empowers positive behaviour change.
+•	Policy Recommendations: Effective intervention requires a shift from individual behaviour-based strategies (such as general sugar taxes) to structural reforms, including community-led food governance, responsible stocking mandates in remote stores, and subsidies for healthy essentials.
